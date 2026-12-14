@@ -2,7 +2,7 @@
 
 > Automated weekly verification of core Hong Kong / Macau / Taiwan portals, English guides, live pricing pages, and free diagnostic tools referenced in this repository.
 
-- **Last Verified (UTC)**: `2026-12-07 11:54 UTC`
+- **Last Verified (UTC)**: `2026-12-14 17:51 UTC`
 - **Workflow**: [`.github/workflows/weekly-verify.yml`](.github/workflows/weekly-verify.yml) (Runs every Monday 02:30 UTC + manual `workflow_dispatch`)
 
 | Target URL | Purpose | HTTP Status | Result |
