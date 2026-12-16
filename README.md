@@ -207,6 +207,16 @@
 
 ---
 
+## 🏦 配套延伸：香港銀行開戶預留手機號與海外實體卡防鎖自查
+
+針對計劃親身赴港開立匯豐（HSBC HK）、中銀香港或眾安（ZA Bank）戶口，同時又需要穩定綁定 ChatGPT / OpenAI 帳號驗證的跨境開發者與團隊，建議在「銀行預留號碼」與「AI 帳號綁定號碼」上分層做好防鎖與換機兼容檢查：
+
+- [2026 香港銀行開戶匯豐／中銀／眾安手機號選型與保號指南](https://getgiffgaff.com/guides/hong-kong-bank-account-phone-number-2026/) — 梳理內地漫遊號、香港本地卡與海外實體 SIM 在開戶收 OTP 及長期保號上的關鍵差異。
+- [ChatGPT / OpenAI 帳號海外實體手機號綁定參考](https://getgiffgaff.com/guides/chatgpt-phone-verification/) — 說明為何應避免使用多人共享接碼平台，以及實體卡號碼在綁定與換綁時的注意事項。
+- [國行／港版手機海外 SIM 與 eSIM 兼容性零登錄速查器](https://getgiffgaff.com/tools/china-phone-sim-compatibility/) — 出發或插卡前 10 秒核對國行單/雙卡與港版機型對實體 SIM / eSIM 的支援情況（純本機運行，零上傳）。
+
+---
+
 ## <a id="star-history"></a>九、Star History
 
 <div align="center">
