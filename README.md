@@ -7,7 +7,7 @@
 <p>覆蓋 HSBC／中銀／恒生／ZA Bank／Mox／澳門中銀／台灣五大銀行拒付排查 · LIHKG 連登與 PTT／Dcard 實測對比 · FPS／PayMe／AlipayHK／MPay／台灣 5% 營業稅邊界 · Gemini Pro &amp; Google AI Ultra（5x／20x）· 港澳核數憑證與大灣區內地 3% 增值稅專票對接</p>
 
 <p>
-  <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--05-10b981?style=flat-square" alt="Updated 2026-12-05"></a>
+  <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--16-10b981?style=flat-square" alt="Updated 2026-12-16"></a>
   <img src="https://img.shields.io/badge/Region-HK%20%7C%20MO%20%7C%20TW%20%7C%20EN-047857?style=flat-square" alt="Regions HK MO TW EN">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2563eb?style=flat-square" alt="License MIT"></a>
   <a href="https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026/commits/main"><img src="https://img.shields.io/github/last-commit/siuserxiaowei/hk-macau-chatgpt-guide-2026?style=flat-square&color=0f766e" alt="Last Commit"></a>
@@ -214,6 +214,17 @@
 - [2026 香港銀行開戶匯豐／中銀／眾安手機號選型與保號指南](https://getgiffgaff.com/guides/hong-kong-bank-account-phone-number-2026/) — 梳理內地漫遊號、香港本地卡與海外實體 SIM 在開戶收 OTP 及長期保號上的關鍵差異。
 - [ChatGPT / OpenAI 帳號海外實體手機號綁定參考](https://getgiffgaff.com/guides/chatgpt-phone-verification/) — 說明為何應避免使用多人共享接碼平台，以及實體卡號碼在綁定與換綁時的注意事項。
 - [國行／港版手機海外 SIM 與 eSIM 兼容性零登錄速查器](https://getgiffgaff.com/tools/china-phone-sim-compatibility/) — 出發或插卡前 10 秒核對國行單/雙卡與港版機型對實體 SIM / eSIM 的支援情況（純本機運行，零上傳）。
+
+---
+
+## 🏢 Enterprise & Cross-Border Team Physical SIM Verification + China Digital VAT Fapiao（`数电普票 / 专票`）
+
+針對在深圳、廣州、上海等地設有研發中心的大灣區跨境企業、港資內地子公司及出海團隊：當團隊批量採購 ChatGPT / Codex / Claude 獨立席位，或同步維護香港銀行、美國華美銀行（East West Bank）與美股／跨境收款帳戶時，建議將「**一人一卡獨立海外實體 SIM 台帳**」與「**內地主體合規數電發票入帳**」一併納入採購內控：
+
+- **[企業與跨境團隊海外實體 SIM 批量採購與獨立號源方案 (`/enterprise/`)](https://getgiffgaff.com/enterprise/)** — 適用於大灣區研發團隊、跨境電商矩陣與出海工作室按席位配發全新未激活英國 `+44`／美國 `+1`／香港 `+852` 實體卡，建立 ICCID 與保號週期交接台帳，避免員工離職或共用接碼號引發連鎖風控。
+- **[海外手機卡國內數電普票／專票說明與對公／公務卡報銷核對 (`/invoices/`)](https://getgiffgaff.com/invoices/)** — 支援大灣區內地分公司對公轉帳、高校科研公務卡與單位抬頭**中國內地數電普票 / 增值稅專票**，清晰對齊「採購明細 · 付款主體 · 發票抬頭」三流合一入帳要求。
+- **[2026 華美銀行（East West Bank）與美股／跨境帳戶美國 `+1` 實體卡收碼邊界指南](https://getgiffgaff.com/guides/east-west-bank-us-stock-sim-card-2026/)** — 拆解 Google Voice 等 VoIP 虛擬號與美國原生實體 `+1` SIM 在美資銀行開戶 OTP、跨境電匯二次驗證與長期漫遊收碼上的實測差異。
+- **[11 Free No-Login Overseas SIM & eSIM Browser Tools (`/en/tools/`)](https://getgiffgaff.com/en/tools/)** — 面向國際團隊與 Expat Engineers 的 11 款純前端免登入工具集（涵蓋 9 地區機型 eSIM 兼容速查、英國 BS 7666 郵編校驗、`+44` E.164 格式化、漫遊資費計算與 6 個月 `.ics` 保號日曆生成，零登入、零資料上傳）。
 
 ---
 
