@@ -4,10 +4,10 @@
 
 <p><strong>香港 · 澳門 · 台灣個人用戶、開發者、Startup 與大灣區跨境團隊的開源核對指南</strong></p>
 
-<p>覆蓋 HSBC／中銀／恒生／ZA Bank／Mox／澳門中銀／台灣五大銀行拒付排查 · LIHKG 連登與 PTT／Dcard 實測對比 · FPS／PayMe／AlipayHK／MPay／台灣 5% 營業稅邊界 · Gemini Pro &amp; Google AI Ultra（5x／20x）· 港澳核數憑證與大灣區內地 3% 增值稅專票對接</p>
+<p>覆蓋 HSBC／中銀／恒生／ZA Bank／Mox／澳門中銀／台灣五大銀行拒付排查 · LIHKG 連登與 PTT／Dcard 實測對比 · FPS／PayMe／AlipayHK／MPay／台灣 5% 營業稅邊界 · Gemini Pro &amp; Google AI Ultra（5x／20x）· 港澳核數憑證與大灣區內地 1% 數電普票／3% 專票</p>
 
 <p>
-  <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--17-10b981?style=flat-square" alt="Updated 2026-12-17"></a>
+  <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--19-10b981?style=flat-square" alt="Updated 2026-12-19"></a>
   <img src="https://img.shields.io/badge/Region-HK%20%7C%20MO%20%7C%20TW%20%7C%20EN-047857?style=flat-square" alt="Regions HK MO TW EN">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2563eb?style=flat-square" alt="License MIT"></a>
   <a href="https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026/commits/main"><img src="https://img.shields.io/github/last-commit/siuserxiaowei/hk-macau-chatgpt-guide-2026?style=flat-square&color=0f766e" alt="Last Commit"></a>
@@ -24,8 +24,10 @@
 
 <p>
   <a href="https://payforgpt.com/"><strong>⚡ ChatGPT 代充與充值首頁</strong></a> &nbsp;·&nbsp;
+  <a href="https://payforgpt.com/qiye-caigou"><strong>🏢 企業採購</strong></a> &nbsp;·&nbsp;
+  <a href="https://payforgpt.com/lab"><strong>🔬 實驗室採購</strong></a> &nbsp;·&nbsp;
+  <a href="https://payforgpt.com/invoices"><strong>🧾 中國內地開票</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/zh-hant"><strong>🇭🇰 港澳台繁體入口</strong></a> &nbsp;·&nbsp;
-  <a href="https://payforgpt.com/invoices"><strong>🧾 ChatGPT 國內開票</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/about"><strong>ℹ️ 關於 PayForGPT</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/en"><strong>🇬🇧 English HK Portal</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/zh-hant/price"><strong>💱 即時港幣／台幣價格頁</strong></a> &nbsp;·&nbsp;
@@ -124,7 +126,7 @@
 |---|---|---|---|
 | **ChatGPT Plus 月卡** | 官方 US$20／月檔位 | 港澳台個人主力、日常寫作、研究與輕量 Codex | [繁體即時價格頁](https://payforgpt.com/zh-hant/price) · [全站價格總覽](https://payforgpt.com/price) |
 | **ChatGPT 5x 月卡（對齊 Pro 100）** | 官方 US$100／月檔位 | 產品經理、全棧工程師、高頻 Codex 與深度研究 | [港澳 Pro／Codex 實戰攻略](https://payforgpt.com/zh-hant/region/hong-kong-macau-chatgpt-pro-codex-guide) |
-| **ChatGPT 20x 月卡（對齊 Pro 200）** | 官方 US$200／月檔位 | 核心研發團隊、高強度自動化開發；**大灣區內地主體滿 5 套起 ¥1,520／套含中國內地 3% 增值稅專票** | [企業對公採購與 3% 專票試算](https://payforgpt.com/qiye-caigou#procurement-calculator) |
+| **ChatGPT 20x 月卡（對齊 Pro 200）** | 官方 US$200／月檔位 | 核心研發團隊、高強度自動化開發。內地主體採購請先索取含票報價 | [企業對公採購](https://payforgpt.com/qiye-caigou) |
 | **Gemini Pro 月卡（原號／成品號）** | 官方 Google AI Pro 檔位 | Google 生態深度研究、多模態創作；**土耳其區方案：質保訂閱，非違規掉訂閱按剩餘天數按比例退款，封號不換** | [Gemini Pro 專頁](https://payforgpt.com/gemini-pro) |
 | **Google AI Ultra 5x／20x（原號／成品號）** | 官方 Google AI Ultra 檔位 | 高配多模態、Gemini 4 Neon 與 Antigravity 研發團隊；港澳用戶務必留意 `pay.google.com` 地區與港幣扣款額度陷阱 | [Google AI Ultra 專頁](https://payforgpt.com/google-ai-ultra) |
 
@@ -153,7 +155,7 @@
    - 統一以人民幣結算，支援**中國內地支付寶**與**對公／人工銀行轉賬**。
    - **暫不支援**自動直付 **FPS 轉數快、PayMe、AlipayHK、MPay（澳門通）、LINE Pay、台灣超商付款、微信在線支付**，且 **USDT 已停用**。
 4. **香港／澳門／台灣主體 vs 大灣區內地分公司發票分流**：
-   - **設有中國內地分公司／研發中心（深圳、廣州、上海等）**：由內地主體採購可開具**中國內地數電發票**（1–4 套按實價 0 加點當天開普票；**ChatGPT 20x 滿 5 套起 ¥1,520／套含中國內地 3% 增值稅專票**＋當天蓋章合同），詳見 [開票說明與樣票](https://payforgpt.com/invoices) 與 [跨境無票 vs 3% 專票稅負試算器](https://payforgpt.com/tools/cross-border-tax-compare)。
+   - **設有中國內地分公司／研發中心（深圳、廣州、上海等）**：如由內地主體向 PayForGPT 採購，國內數電普票票面稅率 1%，專票票面稅率 3%，含票實付金額另行報價（付款前書面確認抬頭、類目與開票時間）。請先核對[開票說明與樣票](https://payforgpt.com/invoices)，再按書面報價做[跨境稅負試算](https://payforgpt.com/tools/cross-border-tax-compare)。
    - **純香港／澳門／台灣本地公司**：中國內地電子增值稅發票**並非台灣財政部統一發票**，亦不等同香港本地稅單；純港澳公司可保留站內 `/order` 商業收據／明細、銀行付款水單與驗收紀錄，並與當地執業會計師確認利得稅／報銷入帳規範。
 5. **售後與退款條款分層核對**：
    - **通用底線**：**充值失敗全額退款**；下單後請保存原下單電郵、訂單號與查單密碼，全程於 [訂單查詢頁](https://payforgpt.com/order) 留痕。
@@ -189,9 +191,9 @@
 
 ---
 
-### 2026-12 口徑更新與延伸入口
+### 採購、開票與售後聯絡方式
 
-> **2026-12 開票口徑更新**：內地合規企業主體開具的增值稅專用發票已統一為 **3% 小規模／小微企業增值稅專用發票**（1–4 席數電普票 0 加點當天開；5 席起或企業／高校對公支援 3% 專票、對公轉帳與蓋章合同），舊版「6% 專票」表述已停用。開票與企業採購請付款前加專線微信 `siuserxiaowei`（小偉）核對抬頭與付款方式（個人自用訂單核單維持客服微信 `TokenBuddy`）。
+> **PayForGPT 開票政策（2026-12-19 核對）**　國內數電普票票面稅率 1%，專票票面稅率 3%，含票實付金額另行報價（付款前書面確認抬頭、類目與開票時間）。企業採購、開票、個人訂單核對與售後均可透過微信聯絡 **siuserxiaowei（小伟）**。
 
 - 開通前核對服務邊界、臨時 Session 處理方式與售後規則：[PayForGPT 信任與安全說明](https://payforgpt.com/trust)
 - Codex 額度與 Plus / Pro 5x / Pro 20x 檔位怎麼選：[Codex 儲值與檔位說明](https://payforgpt.com/codex)

@@ -5,7 +5,7 @@
 <p><strong>Practical open-source playbook for Hong Kong expats, international founders, developers, and HK Limited startups navigating bank card declines, AI region blocks, and Profits Tax expense documentation</strong></p>
 
 <p>
-  <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--02-10b981?style=flat-square" alt="Updated 2026-12-02"></a>
+  <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--19-10b981?style=flat-square" alt="Updated 2026-12-19"></a>
   <img src="https://img.shields.io/badge/Region-HK%20%7C%20MO%20%7C%20GBA%20%7C%20EN-047857?style=flat-square" alt="Region HK MO GBA EN">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2563eb?style=flat-square" alt="License MIT"></a>
   <a href="https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026/releases"><img src="https://img.shields.io/github/v/release/siuserxiaowei/hk-macau-chatgpt-guide-2026?style=flat-square&color=1d4ed8" alt="Latest Release"></a>
@@ -20,6 +20,9 @@
 
 <p>
   <a href="https://payforgpt.com/en"><strong>🇬🇧 PayForGPT English Portal</strong></a> &nbsp;·&nbsp;
+  <a href="https://payforgpt.com/qiye-caigou"><strong>🏢 Enterprise Procurement</strong></a> &nbsp;·&nbsp;
+  <a href="https://payforgpt.com/lab"><strong>🔬 Research Labs</strong></a> &nbsp;·&nbsp;
+  <a href="https://payforgpt.com/invoices"><strong>🧾 Mainland Invoices</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/price"><strong>💱 Live Pricing Page</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/tools/subscription-cost-calculator"><strong>🧮 Cost & Fee Calculator</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/tools/cross-border-tax-compare"><strong>📊 Cross-Border Tax Compare</strong></a> &nbsp;·&nbsp;
@@ -85,7 +88,7 @@ Before purchasing any subscription or changing payment setups, verify your brows
 - **ChatGPT Go / Plus / Pro (5x & 20x)**: Dedicated personal account upgrades (never shared seats). No account password, corporate email password, or 2FA code is ever requested. If an order requires a one-time temporary `Session JSON`, it is not stored and you can click **Log out of all devices** inside ChatGPT Security settings right after activation.
 - **Gemini Pro & Google AI Ultra (5x / 20x)**: Available as own-account or standalone ready-account options. For **Gemini Turkey-region plans**, warranty terms are explicitly scoped: **subscription warranty with prorated refund by remaining days for non-violation drops; account bans are not replaced** (`質保訂閱，非違規掉訂閱按剩餘天數按比例退款，封號不換`).
 - **Hong Kong Limited (No Mainland Subsidiary)**: Keep the downloadable `/order` commercial receipt, bank transfer/payment slip, and internal software procurement approval memo for your Hong Kong CPA / auditor when claiming business expenses under **HK Profits Tax**. Note that China mainland VAT invoices are **not** Hong Kong statutory tax receipts or Taiwan uniform invoices.
-- **HK Parent + Shenzhen / Guangzhou Mainland Subsidiary (GBA Teams)**: If your R&D entity is registered in Mainland China, procure through your Mainland entity for compliant China mainland electronic VAT invoicing — including the verified enterprise B2B tier: **ChatGPT 20x from 5 seats at ¥1,520/seat including a 3% China mainland VAT special invoice (small-scale/micro-enterprise rate)** (`ChatGPT 20x 滿 5 套起 ¥1,520/套含中國內地 3% 增值稅專票`) plus same-day stamped contract. Model the exact tax impact with the [Cross-Border Tax Comparison Calculator](https://payforgpt.com/tools/cross-border-tax-compare).
+- **HK parent with a Shenzhen or Guangzhou subsidiary** — If the mainland entity is the buyer, ask PayForGPT for a written quote. Domestic China e-invoice (1% general / 3% VAT special invoice; tax-included total quoted separately before payment). Confirm the buyer’s legal name, invoice category and issue date in writing before paying. For procurement, invoicing or support, contact **siuserxiaowei** on WeChat. Policy checked on 2026-12-19. Use the [Cross-Border Tax Comparison Calculator](https://payforgpt.com/tools/cross-border-tax-compare) with the quoted amount.
 
 ---
 
