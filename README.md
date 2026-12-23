@@ -10,9 +10,9 @@
   <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--19-10b981?style=flat-square" alt="Updated 2026-12-19"></a>
   <img src="https://img.shields.io/badge/Region-HK%20%7C%20MO%20%7C%20TW%20%7C%20EN-047857?style=flat-square" alt="Regions HK MO TW EN">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2563eb?style=flat-square" alt="License MIT"></a>
-  <a href="https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026/commits/main"><img src="https://img.shields.io/github/last-commit/siuserxiaowei/hk-macau-chatgpt-guide-2026?style=flat-square&color=0f766e" alt="Last Commit"></a>
-  <a href="https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026/releases"><img src="https://img.shields.io/github/v/release/siuserxiaowei/hk-macau-chatgpt-guide-2026?style=flat-square&color=1d4ed8" alt="Latest Release"></a>
-  <a href="https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026/stargazers"><img src="https://img.shields.io/github/stars/siuserxiaowei/hk-macau-chatgpt-guide-2026?style=social" alt="GitHub Stars"></a>
+  <a href="https://github.com/payforgpt/hk-macau-chatgpt-guide-2026/commits/main"><img src="https://img.shields.io/github/last-commit/payforgpt/hk-macau-chatgpt-guide-2026?style=flat-square&color=0f766e" alt="Last Commit"></a>
+  <a href="https://github.com/payforgpt/hk-macau-chatgpt-guide-2026/releases"><img src="https://img.shields.io/github/v/release/payforgpt/hk-macau-chatgpt-guide-2026?style=flat-square&color=1d4ed8" alt="Latest Release"></a>
+  <a href="https://github.com/payforgpt/hk-macau-chatgpt-guide-2026/stargazers"><img src="https://img.shields.io/github/stars/payforgpt/hk-macau-chatgpt-guide-2026?style=social" alt="GitHub Stars"></a>
 </p>
 
 <p>
@@ -33,7 +33,7 @@
   <a href="https://payforgpt.com/zh-hant/price"><strong>💱 即時港幣／台幣價格頁</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/tools/subscription-cost-calculator"><strong>🧮 訂閱總成本計算器</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/tools/cross-border-tax-compare"><strong>📊 跨境無票 vs 3% 專票試算</strong></a> &nbsp;·&nbsp;
-  <a href="https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/"><strong>📖 GitHub Pages 閱讀版</strong></a>
+  <a href="https://payforgpt.github.io/hk-macau-chatgpt-guide-2026/"><strong>📖 GitHub Pages 閱讀版</strong></a>
 </p>
 
 <p>
@@ -202,8 +202,8 @@
 
 | 開源倉庫 | 核心內容 | 網頁閱讀版 |
 |---|---|---|
-| **[siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)** | ChatGPT 企業報銷 OA 附言、會計分錄、三方比價開源模板庫 + Python 稅負試算腳本 | [GitHub Pages](https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
-| **[siuserxiaowei/chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** | 中國內地企業對公採購、數電發票驗真與 3% 增值稅專票全量指南 | [GitHub Pages](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/) |
+| **[siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)** | ChatGPT 企業報銷 OA 附言、會計分錄、三方比價開源模板庫 + Python 稅負試算腳本 | [GitHub Pages](https://payforgpt.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
+| **[siuserxiaowei/chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** | 中國內地企業對公採購、數電發票驗真與 3% 增值稅專票全量指南 | [GitHub Pages](https://payforgpt.github.io/chatgpt-china-invoice-reimbursement-guide/) |
 | **[siuserxiaowei/chatgpt-env-pow-doctor](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor)** | 零依賴 Node.js / Python CLI + Agent Skill：檢測 ChatGPT / Codex / Gemini 降智 PoW、IP/ASN 風險與港澳出口節點延遲 | [GitHub 倉庫](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor) |
 | **[siuserxiaowei/payforgpt-env-pow-checker](https://github.com/siuserxiaowei/payforgpt-env-pow-checker)** | 純本地零上傳 Chrome 輕量擴充功能（6 維環境與 ChatGPT PoW 難度自檢） | [GitHub Repo](https://github.com/siuserxiaowei/payforgpt-env-pow-checker) |
 
@@ -233,11 +233,11 @@
 ## <a id="star-history"></a>九、Star History
 
 <div align="center">
-  <a href="https://star-history.com/#siuserxiaowei/hk-macau-chatgpt-guide-2026&Date">
+  <a href="https://star-history.com/#payforgpt/hk-macau-chatgpt-guide-2026&Date">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=siuserxiaowei/hk-macau-chatgpt-guide-2026&type=Date&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=siuserxiaowei/hk-macau-chatgpt-guide-2026&type=Date" />
-      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=siuserxiaowei/hk-macau-chatgpt-guide-2026&type=Date" width="680" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=payforgpt/hk-macau-chatgpt-guide-2026&type=Date&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=payforgpt/hk-macau-chatgpt-guide-2026&type=Date" />
+      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=payforgpt/hk-macau-chatgpt-guide-2026&type=Date" width="680" />
     </picture>
   </a>
 </div>
